@@ -1,5 +1,13 @@
 # Project RT
 
+> **빨간 화면에서 기다리다 초록으로 바뀌면 눌러 5번 평균 반응 속도를 재는 웹 테스트 (모바일 진동 지원). (같은 주제의 단순판: rt-app)**
+
+- **만든 때:** 2026년 2월 4일
+- **스택:** HTML / CSS / JavaScript (파일 하나)
+- **실행:** `index.html`을 브라우저로 열기.
+
+---
+
 **Project RT** is a minimal web-based reaction time test.
 
 Wait on the red screen,  
